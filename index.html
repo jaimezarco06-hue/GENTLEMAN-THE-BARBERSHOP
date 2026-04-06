@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gentleman The BarberShop | Barbería Premium en Aravaca, Madrid</title>
+  <meta name="description" content="La barbería de confianza en Aravaca, Madrid. Cortes de pelo profesionales, atención personalizada y buen ambiente. Reserva tu cita hoy." />
+  <meta name="keywords" content="barbería Aravaca, corte de pelo Madrid, Gentleman BarberShop, barbero Madrid" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <div class="logo-text">
+          <span class="logo-main">GENTLEMAN</span>
+          <span class="logo-sub">THE BARBERSHOP</span>
+        </div>
+      </div>
+      <nav class="nav-links" id="nav-links">
+        <a href="#services" class="nav-link">Servicios</a>
+        <a href="#about" class="nav-link">Nosotros</a>
+        <a href="#testimonials" class="nav-link">Reseñas</a>
+        <a href="#contact" class="nav-link">Contacto</a>
+        <a href="tel:695964710" class="nav-cta" id="header-cta">Reservar Cita</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="hero-bg.jpg" alt="Interior de Gentleman The BarberShop" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Aravaca, Madrid
+        <span class="badge-dot"></span>
+      </div>
+      <h1 class="hero-headline">
+        ¡Haz de cada corte<br />
+        <em>una experiencia única!</em>
+      </h1>
+      <p class="hero-sub">
+        Profesionalismo y buen ambiente<br class="br-desktop" />
+        en el corazón de Aravaca.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:695964710" class="btn-primary" id="hero-cta">
+          <span class="btn-icon">📞</span>
+          Reserva tu cita hoy
+        </a>
+        <a href="#services" class="btn-ghost">
+          Ver servicios
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3l5 5-5 5M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">+10</span>
+          <span class="stat-label">Años de experiencia</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">5★</span>
+          <span class="stat-label">En Google Reviews</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Satisfacción</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>
+        <span>Profesionalismo garantizado</span>
+      </div>
+      <div class="trust-dot"></div>
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>Atención personalizada</span>
+      </div>
+      <div class="trust-dot"></div>
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span>Tu barbería de confianza</span>
+      </div>
+      <div class="trust-dot"></div>
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" fill="currentColor"/></svg>
+        <span>Ambiente agradable</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestros Servicios</span>
+        <h2 class="section-title">Lo que hacemos mejor</h2>
+        <p class="section-sub">Cada servicio está diseñado para darte el mejor resultado posible, adaptado a tu estilo y necesidades.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" id="service-corte">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon">
+              <path d="M10 38 C10 38, 16 30, 24 24 C32 18, 38 10, 38 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M10 10 C10 10, 16 18, 24 24 C32 30, 38 38, 38 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="2"/>
+              <circle cx="10" cy="38" r="3.5" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Cortes de Pelo</h3>
+            <p class="service-desc">Cortes adaptados a tu estilo y necesidades. Desde clásicos a modernos, el resultado que buscas.</p>
+            <div class="service-tags">
+              <span class="tag">Clásico</span>
+              <span class="tag">Moderno</span>
+              <span class="tag">Degradado</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" id="service-asesoramiento">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon">
+              <path d="M24 4C13 4 4 13 4 24s9 20 20 20 20-9 20-20S35 4 24 4z" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M24 16v8l5 3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="24" cy="34" r="1.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Asesoramiento Personalizado</h3>
+            <p class="service-desc">Te escuchamos y asesoramos para encontrar el estilo que mejor te siente. Tu opinión, nuestra prioridad.</p>
+            <div class="service-tags">
+              <span class="tag">Consulta</span>
+              <span class="tag">Estilo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" id="service-ninos">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none" class="service-icon">
+              <circle cx="24" cy="16" r="8" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M10 44c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M34 10c2 1.5 4 4 4 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="service-content">
+            <h3 class="service-name">Cortes para Niños</h3>
+            <p class="service-desc">Un espacio amigable y de confianza para los más pequeños. Padres y madres, estáis en buenas manos.</p>
+            <div class="service-tags">
+              <span class="tag">Infantil</span>
+              <span class="tag">Familia</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="services-cta">
+        <p>¿Listo para tu mejor corte?</p>
+        <a href="tel:695964710" class="btn-primary" id="services-cta-btn">Reservar Ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-card about-card-main">
+          <div class="about-card-inner">
+            <div class="about-number">+10</div>
+            <div class="about-number-label">Años sirviendo a la comunidad</div>
+          </div>
+        </div>
+        <div class="about-card about-card-secondary">
+          <div class="about-card-inner">
+            <div class="about-quote-mark">"</div>
+            <div class="about-mini-quote">No termina el corte hasta que no cumpla tus expectativas.</div>
+            <div class="about-mini-author">— Mario Pérez Cascón</div>
+          </div>
+        </div>
+        <div class="about-floater">
+          <svg viewBox="0 0 24 24" fill="none" class="floater-icon"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>
+          <span>4.9 / 5</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">Quiénes Somos</span>
+        <h2 class="section-title">Tu barbería de confianza<br /><em>en Aravaca</em></h2>
+        <p class="about-text">
+          En Gentleman The BarberShop, nos enorgullece ofrecer un servicio personalizado y de alta calidad. Con años de experiencia en el sector, nuestro equipo está dedicado a cumplir y superar tus expectativas.
+        </p>
+        <p class="about-text">
+          Conocemos a nuestros clientes por su nombre, recordamos su estilo y nos aseguramos de que cada visita sea una experiencia que quieras repetir.
+        </p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <span>Calidad en cada corte</span>
+          </div>
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <span>Trato cercano y profesional</span>
+          </div>
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <span>Buenos precios, siempre</span>
+          </div>
+        </div>
+        <a href="tel:695964710" class="btn-primary" id="about-cta">Visítanos hoy</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reseñas Reales</span>
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+        <div class="stars-row" aria-label="5 estrellas de media">
+          <svg viewBox="0 0 20 20" class="star-icon"><path d="M10 1l2.39 5.26L18 7.27l-4 3.9.94 5.5L10 14.09l-4.94 2.59L7 11.17 3 7.27l5.61-1.01L10 1z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 20 20" class="star-icon"><path d="M10 1l2.39 5.26L18 7.27l-4 3.9.94 5.5L10 14.09l-4.94 2.59L7 11.17 3 7.27l5.61-1.01L10 1z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 20 20" class="star-icon"><path d="M10 1l2.39 5.26L18 7.27l-4 3.9.94 5.5L10 14.09l-4.94 2.59L7 11.17 3 7.27l5.61-1.01L10 1z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 20 20" class="star-icon"><path d="M10 1l2.39 5.26L18 7.27l-4 3.9.94 5.5L10 14.09l-4.94 2.59L7 11.17 3 7.27l5.61-1.01L10 1z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 20 20" class="star-icon"><path d="M10 1l2.39 5.26L18 7.27l-4 3.9.94 5.5L10 14.09l-4.94 2.59L7 11.17 3 7.27l5.61-1.01L10 1z" fill="currentColor"/></svg>
+          <span class="stars-label">Media 5.0 en Google</span>
+        </div>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card featured-testimonial" id="review-andres">
+          <div class="testimonial-header">
+            <div class="reviewer-avatar" aria-hidden="true">AN</div>
+            <div class="reviewer-info">
+              <span class="reviewer-name">Andres Navarro</span>
+              <span class="reviewer-handle">LuisAndrez · Google</span>
+            </div>
+            <div class="testimonial-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+          </div>
+          <blockquote class="testimonial-text">
+            "Los mejores de Aravaca sin duda. Profesionales, amables y puntuales, se preocupan de verdad por el cliente te escuchan y asesoran. Siempre salgo contento con el resultado. Trato cercano y ambiente agradable. 100% recomendables!!!"
+          </blockquote>
+          <div class="testimonial-footer">
+            <span class="testimonial-google-badge">
+              <svg viewBox="0 0 24 24" class="google-g"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review
+            </span>
+          </div>
+        </div>
+
+        <div class="testimonial-card" id="review-mario">
+          <div class="testimonial-header">
+            <div class="reviewer-avatar" aria-hidden="true">MP</div>
+            <div class="reviewer-info">
+              <span class="reviewer-name">Mario Pérez Cascón</span>
+              <span class="reviewer-handle">Google</span>
+            </div>
+            <div class="testimonial-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+          </div>
+          <blockquote class="testimonial-text">
+            "Llevo cortándome el pelo con Adil desde hace más de 10 años!!! El mejor peluquero con diferencia, profesional, se toma el tiempo necesario para cortarte y hasta que no cumpla tus expectativas no termina el corte. Muy recomendable ya vivas por la zona o te tengas que desplazar. No volverás a cambiar de Barbería!!!"
+          </blockquote>
+          <div class="testimonial-footer">
+            <span class="testimonial-google-badge">
+              <svg viewBox="0 0 24 24" class="google-g"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review
+            </span>
+          </div>
+        </div>
+
+        <div class="testimonial-card" id="review-luis">
+          <div class="testimonial-header">
+            <div class="reviewer-avatar" aria-hidden="true">LL</div>
+            <div class="reviewer-info">
+              <span class="reviewer-name">Luis Lazaro</span>
+              <span class="reviewer-handle">Google</span>
+            </div>
+            <div class="testimonial-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+          </div>
+          <blockquote class="testimonial-text">
+            "Awesome place. Good cuts, good price and nice people. Everything you could ask for. ¡Totalmente recomendable!"
+          </blockquote>
+          <div class="testimonial-footer">
+            <span class="testimonial-google-badge">
+              <svg viewBox="0 0 24 24" class="google-g"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review
+            </span>
+          </div>
+        </div>
+
+        <div class="testimonial-card" id="review-patricia">
+          <div class="testimonial-header">
+            <div class="reviewer-avatar" aria-hidden="true">P</div>
+            <div class="reviewer-info">
+              <span class="reviewer-name">Patricia</span>
+              <span class="reviewer-handle">Google</span>
+            </div>
+            <div class="testimonial-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+          </div>
+          <blockquote class="testimonial-text">
+            "Llevo años trayendo a mis hijos a que se corten aquí y son los mejores. Siempre salimos satisfechos, además Adil, el dueño, es super atento y muy simpático, mis hijos están encantados con él. ¡Y además muy bien de precio!"
+          </blockquote>
+          <div class="testimonial-footer">
+            <span class="testimonial-google-badge">
+              <svg viewBox="0 0 24 24" class="google-g"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Google Review
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" id="cta-band">
+    <div class="cta-band-inner">
+      <div class="cta-band-text">
+        <h2>¿Listo para tu siguiente corte?</h2>
+        <p>Llámanos y reserva tu cita. Sin complicaciones.</p>
+      </div>
+      <a href="tel:695964710" class="btn-primary btn-large" id="band-cta">
+        <span class="btn-icon">📞</span>
+        695 96 47 10
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Encuéntranos</span>
+        <h2 class="section-title">Visítanos en Aravaca</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card" id="contact-address">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" class="contact-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div>
+              <h3 class="contact-label">Dirección</h3>
+              <p class="contact-value">Av. de la Osa Mayor, 43<br />Moncloa – Aravaca, Madrid</p>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" class="contact-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.17 6.17l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div>
+              <h3 class="contact-label">Teléfono</h3>
+              <a href="tel:695964710" class="contact-value contact-link">695 96 47 10</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-hours">
+            <div class="contact-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" class="contact-icon"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h3 class="contact-label">Horario</h3>
+              <p class="contact-value">Lun – Sáb: 9:00 – 20:00<br />Domingo: Cerrado</p>
+            </div>
+          </div>
+          <a href="tel:695964710" class="btn-primary" id="contact-cta" style="margin-top: 1.5rem; display: inline-flex;">
+            Reservar ahora
+          </a>
+        </div>
+        <div class="map-embed">
+          <iframe
+            title="Localización de Gentleman The BarberShop, Av. de la Osa Mayor 43, Aravaca, Madrid"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3036.8!2d-3.7839!3d40.4619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd41880d3a2c76c7%3A0x8f94ce6fe2c22abb!2sGentleman%20The%20BarberShop!5e0!3m2!1ses!2ses!4v1712345678901!5m2!1ses!2ses"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer-bottom">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">✦</span>
+        <div class="logo-text">
+          <span class="logo-main">GENTLEMAN</span>
+          <span class="logo-sub">THE BARBERSHOP</span>
+        </div>
+      </div>
+      <p class="footer-address">Av. de la Osa Mayor, 43 · Aravaca, Madrid · 695 96 47 10</p>
+      <p class="footer-copy">&copy; 2025 Gentleman The BarberShop. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING CTA -->
+  <a href="tel:695964710" class="floating-cta" id="floating-cta" aria-label="Llamar para reservar">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.17 6.17l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+    <span>Reservar</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
